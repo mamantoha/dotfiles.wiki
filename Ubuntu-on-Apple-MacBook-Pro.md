@@ -1,3 +1,8 @@
+## Installation
+
+https://www.howtogeek.com/187410/how-to-install-and-dual-boot-linux-on-a-mac/
+http://www.rodsbooks.com/refind/installing.html#installsh
+
 ### Swap fn -> ctrl && alt -> cmd keys
 
 https://github.com/free5lot/hid-apple-patched
@@ -8,6 +13,17 @@ cd hid-apple-patched
 sudo dkms add .
 sudo dkms build hid-apple/1.0
 sudo dkms install hid-apple/1.0
+```
+
+Then, create file `/etc/modprobe.d/hid_apple.conf`. The following configuration emulates a standard PC layout:
+
+```
+```
+
+Apply the new config file and reboot:
+
+```
+sudo update-initramfs -u
 ```
 
 ### Driver for the FacetimeHD (Broadcom 1570) PCIe webcam
