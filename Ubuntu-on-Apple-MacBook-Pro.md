@@ -21,5 +21,5 @@ git clone git@github.com:patjak/bcwc_pcie.git
 ### Touchpad
 
 ```
-sudo aptitude install xserver-xorg-input-mtrack
+sudo apt install xserver-xorg-input-mtrack
 ```
