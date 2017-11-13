@@ -45,3 +45,7 @@ sudo apt install xserver-xorg-input-mtrack
 ```
 spotify --force-device-scale-factor=1.5
 ```
+
+```
+/opt/Gitter/linux64/Gitter --force-device-scale-factor=1.5
+```
