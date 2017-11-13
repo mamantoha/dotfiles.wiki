@@ -39,3 +39,9 @@ git clone git@github.com:patjak/bcwc_pcie.git
 ```
 sudo apt install xserver-xorg-input-mtrack
 ```
+
+### HiDPI
+
+```
+spotify --force-device-scale-factor=1.5
+```
