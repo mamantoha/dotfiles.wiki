@@ -18,6 +18,11 @@ sudo dkms install hid-apple/1.0
 Then, create file `/etc/modprobe.d/hid_apple.conf`. The following configuration emulates a standard PC layout:
 
 ```
+options hid_apple fnmode=2
+options hid_apple swap_fn_leftctrl=1
+options hid_apple swap_opt_cmd=1
+options hid_apple rightalt_as_rightctrl=1
+options hid_apple ejectcd_as_delete=1
 ```
 
 Apply the new config file and reboot:
