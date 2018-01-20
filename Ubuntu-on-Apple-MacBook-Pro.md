@@ -75,6 +75,12 @@ Run it:
 libinput-gestures-setup start
 libinput-gestures-setup autostart
 ```
+#### Fix instant resume after suspend
+
+```
+sudo echo "w /proc/acpi/wakeup - - - - XHC1" > /usr/lib/tmpfiles.d/disable-usb-wake.conf
+
+```
 
 ### HiDPI
 
