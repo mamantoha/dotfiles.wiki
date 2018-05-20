@@ -25,3 +25,7 @@ To check if it (Synchronization) is NOW set or not set use this command:
 ```
 sudo cat /sys/module/nvidia_drm/parameters/modeset
 ```
+
+Tearing test:
+
+https://www.youtube.com/watch?v=gmHaa5pvpVc
