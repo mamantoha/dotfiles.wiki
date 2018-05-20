@@ -1,5 +1,3 @@
-#### Touchpad gestures in Linux KDE
-
 Your user must be in the `input` group:
 
 ```
@@ -12,7 +10,7 @@ Install additional packages:
 sudo apt install xdotool libinput-tools
 ```
 
-Install (libinput-gestures)[https://github.com/bulletmark/libinput-gestures]:
+Install [libinput-gestures](https://github.com/bulletmark/libinput-gestures):
 
 ```
 git clone http://github.com/bulletmark/libinput-gestures
