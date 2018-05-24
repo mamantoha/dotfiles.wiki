@@ -51,13 +51,3 @@ sudo apt install xserver-xorg-input-mtrack
 sudo echo "w /proc/acpi/wakeup - - - - XHC1" > /usr/lib/tmpfiles.d/disable-usb-wake.conf
 
 ```
-
-### HiDPI
-
-```
-spotify --force-device-scale-factor=1.5
-```
-
-```
-/opt/Gitter/linux64/Gitter --force-device-scale-factor=1.5
-```
