@@ -1,11 +1,11 @@
-```
-wget https://dl.pstmn.io/download/latest/linux64 -O postman.tar.gz
-sudo tar -xzf postman.tar.gz -C /opt
-rm postman.tar.gz
+# Postman
+
+```console
+wget -O- https://dl.pstmn.io/download/latest/linux64 | sudo tar xz -C /opt/
 sudo ln -s /opt/Postman/Postman /usr/bin/postman
 ```
 
-```
+```console
 cat > ~/.local/share/applications/postman.desktop <<EOL
 [Desktop Entry]
 Encoding=UTF-8
@@ -16,4 +16,11 @@ Terminal=false
 Type=Application
 Categories=Development;
 EOL
+```
+
+# Telegram
+
+```console
+wget -O- https://telegram.org/dl/desktop/linux | sudo tar xJ -C /opt/
+sudo ln -s /opt/Telegram/Telegram /usr/local/bin/telegram-desktop
 ```
