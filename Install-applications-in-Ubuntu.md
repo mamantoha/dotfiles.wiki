@@ -25,6 +25,7 @@ wget -O- https://telegram.org/dl/desktop/linux | sudo tar xJ -C /opt/
 sudo ln -s /opt/Telegram/Telegram /usr/local/bin/telegram-desktop
 ```
 
+```console
 cat > ~/.local/share/applications/telegramdesktop.desktop <<EOL
 [Desktop Entry]
 Version=1.0
@@ -38,3 +39,4 @@ Type=Application
 Categories=Network;InstantMessaging;Qt;
 MimeType=x-scheme-handler/tg;
 EOL
+```
