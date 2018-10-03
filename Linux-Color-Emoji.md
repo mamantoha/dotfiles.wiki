@@ -1,24 +1,22 @@
 ```
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd">
-
-<match>
- <test name="family"><string>sans-serif</string></test>
- <edit name="family" mode="prepend" binding="strong">
- <string>Noto Color Emoji</string>
- </edit>
- </match>
-
-<match>
- <test name="family"><string>serif</string></test>
- <edit name="family" mode="prepend" binding="strong">
- <string>Noto Color Emoji</string>
- </edit>
- </match>
-
-<match>
- <test name="family"><string>Apple Color Emoji</string></test>
- <edit name="family" mode="prepend" binding="strong">
- <string>Noto Color Emoji</string>
- </edit>
- </match>
+<?xml version="1.0"?>
+<!DOCTYPE fontconfig SYSTEM "fonts.dtd">
+<fontconfig>
+<alias>
+   <family>sans-serif</family>
+   <prefer>
+     <family>NotoSans</family>
+     <family>NotoColorEmoji</family>
+     <family>NotoEmoji</family>
+   </prefer>
+</alias>
+<alias>
+   <family>serif</family>
+   <prefer>
+     <family>NotoSerif</family>
+     <family>NotoColorEmoji</family>
+     <family>NotoEmoji</family>
+   </prefer>
+</alias>
+</fontconfig>
 ```
