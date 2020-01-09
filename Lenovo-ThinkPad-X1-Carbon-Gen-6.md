@@ -1,4 +1,29 @@
-## Adjusting trackpoint sensitivity
+## Kernel settings
+
+`/etc/default/grub`
+
+```
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash psmouse.synaptics_intertouch=1 mitigations=off"
+```
+
+`psmouse.synaptics_intertouch=1` - to get the TrackPoint and Touchpad to work at the same time.
+
+## Intel Graphics UHD 620
+
+The `modesetting` driver causes tearing in some situations. You can install the `xserver-xorg-video-intel` driver instead and enable the "TearFree" option in your configuration file:
+
+`/usr/share/X11/xorg.conf.d/20-intel.conf`
+
+```
+Section "Device"
+  Identifier "Intel Graphics"
+  Driver     "intel"
+  Option     "TearFree" "true"
+  Option     "DRI" "3"
+EndSection
+```
+
+## Adjusting Trackpoint sensitivity
 
 `/etc/libinput/local-overrides.quirks`
 
