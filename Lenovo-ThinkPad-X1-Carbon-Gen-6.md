@@ -56,3 +56,7 @@ To make the changes take effect:
 udevadm hwdb --update
 udevadm trigger --sysname-match="event*"
 ```
+
+## References
+
+* <https://wiki.archlinux.org/index.php/Lenovo_ThinkPad_X1_Carbon_(Gen_6)>
