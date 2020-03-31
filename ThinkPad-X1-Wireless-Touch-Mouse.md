@@ -1,5 +1,3 @@
-## ThinkPad X1 Wireless Touch Mouse
-
 A solution for the slow and laggy mouse in Bluetooth mode.
 
 Do the following:
