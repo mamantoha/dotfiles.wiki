@@ -21,7 +21,3 @@ spotify --force-device-scale-factor=1.5
 ```
 GDK_SCALE=2 steam
 ```
-
-```
-OPENRA_DISPLAY_SCALE=2 openra-ra
-```
