@@ -24,11 +24,34 @@ Section "Device"
 EndSection
 ```
 
+## Ubuntu wakes up after a few seconds of sleep
+
+`/etc/systemd/system/suspendfix.service`
+
+```ini
+[Unit]
+Description=fix to prevent system from waking immediately after suspend
+
+[Service]
+ExecStart=/bin/sh -c '/bin/echo XHC > /proc/acpi/wakeup'
+ExecStart=/bin/sh -c '/bin/echo EHC1 > /proc/acpi/wakeup'
+ExecStart=/bin/sh -c '/bin/echo EHC2 > /proc/acpi/wakeup'
+Type=oneshot
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
+```
+
+```console
+sudo systemctl status suspendfix.service
+```
+
 ## Adjusting Trackpoint sensitivity
 
 `/etc/libinput/local-overrides.quirks`
 
-```
+```ini
 [Lenovo X1 Carbon 6th Trackpoint]
 MatchUdevType=pointingstick
 MatchName=*TPPS/2 Elan TrackPoint*
