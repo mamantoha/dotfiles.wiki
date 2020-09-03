@@ -21,3 +21,7 @@ spotify --force-device-scale-factor=1.5
 ```
 GDK_SCALE=2 steam
 ```
+
+```
+QT_SCALE_FACTOR=1.5 /opt/viber/Viber
+```
