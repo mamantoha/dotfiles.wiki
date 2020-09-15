@@ -30,12 +30,11 @@ EndSection
 
 ```ini
 [Unit]
-Description=fix to prevent system from waking immediately after suspend
+Description=fix to prevent the system from waking immediately after suspend
 
 [Service]
 ExecStart=/bin/sh -c '/bin/echo XHC > /proc/acpi/wakeup'
-ExecStart=/bin/sh -c '/bin/echo EHC1 > /proc/acpi/wakeup'
-ExecStart=/bin/sh -c '/bin/echo EHC2 > /proc/acpi/wakeup'
+ExecStart=/bin/sh -c '/bin/echo GLAN > /proc/acpi/wakeup'
 Type=oneshot
 RemainAfterExit=yes
 
