@@ -33,3 +33,9 @@ Categories=Network;InstantMessaging;Qt;
 MimeType=x-scheme-handler/tg;
 X-Desktop-File-Install-Version=0.23
 ```
+
+## Opera
+
+```
+sudo cp /snap/chromium-ffmpeg/current/chromium-ffmpeg-98516/chromium-ffmpeg/libffmpeg.so /usr/lib/x86_64-linux-gnu/opera/
+```
