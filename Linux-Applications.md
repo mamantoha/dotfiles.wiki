@@ -39,3 +39,9 @@ X-Desktop-File-Install-Version=0.23
 ```
 sudo cp /snap/chromium-ffmpeg/current/chromium-ffmpeg-98516/chromium-ffmpeg/libffmpeg.so /usr/lib/x86_64-linux-gnu/opera/
 ```
+
+## Slack
+
+```
+xseticon ~/Pictures/slack.png
+```
