@@ -16,7 +16,7 @@ Exec="/opt/Postman/Postman"
 
 ## Telegram
 
-`/.local/share/applications/telegram.desktop`
+`~/.local/share/applications/telegram.desktop`
 
 ```
 [Desktop Entry]
