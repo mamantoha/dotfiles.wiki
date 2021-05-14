@@ -1,3 +1,5 @@
+## Ubuntu 20.04
+
 ```console
 sudo systemctl disable --global pulseaudio
 
