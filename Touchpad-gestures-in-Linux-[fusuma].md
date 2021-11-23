@@ -45,3 +45,24 @@ Name=fusuma
 Exec=/usr/local/bin/fusuma -d
 Comment=multitouch gesture recognizer
 ```
+
+## Wayland
+
+Requires only replacing `xdotool` with `ydotool` in fusuma conf.
+
+<https://github.com/ReimuNotMoe/ydotool>
+
+```
+sudo apt install build-essential cmake git scdoc
+
+git clone git@github.com:ReimuNotMoe/ydotool.git
+cd ydotool
+mkdir build
+cd build
+cmake ..
+make -j `nproc`
+sudo make install
+
+systemctl --user enable ydotool.service
+systemctl --user start ydotool.service
+```
