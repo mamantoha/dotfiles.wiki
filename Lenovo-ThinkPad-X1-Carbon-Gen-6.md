@@ -9,6 +9,10 @@ GRUB_CMDLINE_LINUX_DEFAULT="quiet splash psmouse.synaptics_intertouch=1 mitigati
 * `psmouse.synaptics_intertouch=1` - to get the TrackPoint and Touchpad to work at the same time.
 * `mitigations=off` - disable all optional CPU mitigations in order to improve system performance but potentially putting the hardware at risk
 
+```console
+sudo update-grub
+```
+
 ## Intel Graphics UHD 620
 
 ```console
