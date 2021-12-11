@@ -38,11 +38,13 @@ EndSection
 
 ```ini
 [Unit]
-Description=fix to prevent the system from waking immediately after suspend
+Description=Fix to prevent the system from waking immediately after suspend
+After=network-online.target
+Wants=network-online.target
 
 [Service]
-ExecStart=/bin/sh -c '/bin/echo XHC > /proc/acpi/wakeup'
-ExecStart=/bin/sh -c '/bin/echo GLAN > /proc/acpi/wakeup'
+ExecStart=/bin/bash -c 'grep --silent '^XHC.*disabled' /proc/acpi/wakeup || echo XHC > /proc/acpi/wakeup'
+ExecStart=/bin/bash -c 'grep --silent '^GLAN.*disabled' /proc/acpi/wakeup || echo GLAN > /proc/acpi/wakeup'
 Type=oneshot
 RemainAfterExit=yes
 
