@@ -15,6 +15,18 @@ seta r_customheight "1440"
 ```
 sudo pamac install retroarch libretro-overlays libretro-shaders retroarch-assets-ozone retroarch-assets-xmb libretro-core-info
 ```
+
+### Configuration
+
+When you first run RetroArch it will create the user configuration file `~/.config/retroarch/retroarch.cfg`.
+
+Specify local paths in the global configuration file for downloading cores. For example,
+
+```
+libretro_directory = "~/.config/retroarch/cores"
+libretro_info_path = "~/.config/retroarch/cores/info"
+```
+
 ### Enabling the Online Updater
 
 You can enable it with a configuration file `~/.config/retroarch/retroarch.cfg`:
