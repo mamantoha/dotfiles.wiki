@@ -67,7 +67,7 @@ systemctl --user enable ydotool.service
 systemctl --user start ydotool.service
 ```
 
-Starting from version `1.0.1` `ydotool` broke compatibility with `xdotool`.
+Starting from version `1.0.o` `ydotool` broke compatibility with `xdotool`.
 
 Available key names
 See `/usr/include/linux/input-event-codes.h`
