@@ -66,3 +66,17 @@ sudo make install
 systemctl --user enable ydotool.service
 systemctl --user start ydotool.service
 ```
+
+Starting from version `1.0.1` `ydotool` broke compatibility with `xdotool`.
+
+Available key names
+See `/usr/include/linux/input-event-codes.h`
+
+Syntax: `<keycode>:<pressed>`
+
+Examples:
+
+```
+ydotool key 97:1 66:1 66:0 97:0 # Ctrl+F8
+ydotool key 97:1 67:1 97:0 67:0 # Ctrl+F9
+```
