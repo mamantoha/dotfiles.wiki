@@ -2,8 +2,9 @@
 
 ```
 [ModifierOnlyShortcuts]
-Alt=
-Control=
 Meta=org.kde.plasmashell,/PlasmaShell,org.kde.PlasmaShell,activateLauncherMenu
-Shift=
+```
+
+```console
+qdbus org.kde.KWin /KWin reconfigure
 ```
