@@ -34,9 +34,9 @@ Install MySQL via Homebrew
 ```
 brew install mysql
 sudo touch /var/log/mysqld.log
-sudo chown mama:mama /var/log/mysqld.log
+sudo chown user:user /var/log/mysqld.log
 sudo mkdir /run/mysqld
-sudo chown mama:mama /run/mysqld
+sudo chown user:user /run/mysqld
 brew postinstall mysql
 brew services restart mysql
 ```
