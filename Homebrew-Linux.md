@@ -40,3 +40,13 @@ sudo chown user:user /run/mysqld
 brew postinstall mysql
 brew services restart mysql
 ```
+
+```
+systemctl --user status homebrew.mysql.service
+```
+
+/usr/lib/tmpfiles.d/mysqld.conf
+
+```
+d /run/mysqld 0755 user user
+```
