@@ -20,7 +20,7 @@ rbenv shell 2.6.8
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-## Install MySQL
+## MySQL
 
 Disable system installed MySQL server
 
@@ -47,7 +47,7 @@ brew services restart mysql
 systemctl --user status homebrew.mysql.service
 ```
 
-## Fix autostart
+### Fix autostart
 
 Edit `/usr/lib/tmpfiles.d/mysqld.conf`
 
