@@ -9,7 +9,7 @@ Usage:
 
 `~/.config/fontconfig/conf.d/99-color-emoji.conf`
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE fontconfig SYSTEM "fonts.dtd">
 <fontconfig>
