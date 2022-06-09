@@ -1,4 +1,4 @@
-## Noto Emoji Color fontconfig
+## Noto Color Emoji fontconfig
 
 Usage:
 
