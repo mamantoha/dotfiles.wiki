@@ -120,7 +120,7 @@ Usage:
 
 `vim ~/.config/kwinrc`
 
-```
+```ini
 [ModifierOnlyShortcuts]
 Meta=org.kde.plasmashell,/PlasmaShell,org.kde.PlasmaShell,activateLauncherMenu
 ```
