@@ -128,3 +128,12 @@ Meta=org.kde.plasmashell,/PlasmaShell,org.kde.PlasmaShell,activateLauncherMenu
 ```console
 qdbus org.kde.KWin /KWin reconfigure
 ```
+
+## mpv
+
+`~/.config/mpv/mpv.conf`
+
+```
+hwdec=vaapi
+save-position-on-quit=yes
+```
