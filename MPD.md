@@ -1,14 +1,8 @@
 ```
-sudo apt install mpd paprefs
+sudo apt install mpd
 ```
 
-```
-sudo ln -s /usr/lib/pulse-13.99.1 /usr/lib/pulse-13.99
-```
-
-Click the "Network Server" tab, then check the "Enable network access to local sound devices" box, and finally check the "Don't require authentication" box. 
-
-Edit `/etc/mpd.conf`
+Edit `~/.config/mpd/mpd.conf`
 
 You will need to specify the music directory: `music_directory`
 
@@ -37,6 +31,15 @@ audio_output {
 }
 ```
 
+Or PipeWire:
+
 ```
-sudo systemctl restart mpd.service
+audio_output {
+        type            "pipewire"
+        name            "PipeWire Sound Server"
+}
+```
+
+```
+systemctl --user restart mpd.service
 ```
