@@ -118,6 +118,12 @@ Usage:
 
 ## Meta(Windows) key to open Application Launcher
 
+Test with
+
+```
+qdbus org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.activateLauncherMenu
+```
+
 `vim ~/.config/kwinrc`
 
 ```ini
