@@ -47,6 +47,10 @@ brew services restart mysql
 systemctl --user status homebrew.mysql.service
 ```
 
+```
+ln -s /run/mysqld/mysqld.sock /tmp/mysql.sock
+```
+
 ### Fix autostart
 
 Edit `/usr/lib/tmpfiles.d/mysqld.conf`
