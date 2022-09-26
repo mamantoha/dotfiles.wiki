@@ -60,8 +60,8 @@ d /run/mysqld 0755 user user
 ```
 
 ```
-systemctl --user enable homebrew.mysql.service                                                                                                             
- 
+systemctl --user enable homebrew.mysql.service
+
 Created symlink /home/user/.config/systemd/user/multi-user.target.wants/homebrew.mysql.service → /home/user/.config/systemd/user/homebrew.mysql.service.
 Unit /home/user/.config/systemd/user/homebrew.mysql.service is added as a dependency to a non-existent unit multi-user.target.
 ```
