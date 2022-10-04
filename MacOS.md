@@ -69,3 +69,10 @@ Set DNS
 ```
 networksetup -setdnsservers Wi-Fi 1.1.1.1
 ```
+
+## Applications
+
+* https://github.com/p0deje/Maccy
+* https://github.com/pqrs-org/Karabiner-Elements
+* https://github.com/rxhanson/Rectangle
+* https://github.com/Tunnelblick/Tunnelblick
