@@ -72,6 +72,7 @@ networksetup -setdnsservers Wi-Fi 1.1.1.1
 
 ## Applications
 
+* https://github.com/gnachman/iTerm2
 * https://github.com/p0deje/Maccy
 * https://github.com/pqrs-org/Karabiner-Elements
 * https://github.com/rxhanson/Rectangle
