@@ -16,9 +16,13 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/mas
 ### Install [anyenv](https://github.com/anyenv/anyenv)
 
 ```
-git clone https://github.com/riywo/anyenv ~/.anyenv
+brew install anyenv
 anyenv install rbenv
-rbenv install 2.5.1
+rbenv install 2.7.5
+
+mkdir -p $(anyenv root)/plugins
+git clone https://github.com/znz/anyenv-update.git $(anyenv root)/plugins/anyenv-update
+anyenv update
 ```
 
 ### Install python
