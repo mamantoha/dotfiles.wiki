@@ -1,17 +1,19 @@
+## Setup
+
+### Install [Homebrew](https://docs.brew.sh/)
+
 ```
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 ```
+
+### Install [Oh My Zsh](https://ohmyz.sh/)
 
 ```
 brew install zsh tmux
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 ```
 
-```
-brew install python
-sudo easy_install pip
-pip install --user git+git://github.com/powerline/powerline
-```
+### Install [anyenv](https://github.com/anyenv/anyenv)
 
 ```
 git clone https://github.com/riywo/anyenv ~/.anyenv
@@ -19,11 +21,16 @@ anyenv install rbenv
 rbenv install 2.5.1
 ```
 
+### Install python
+
 ```
-brew install neovim
-curl https://raw.githubusercontent.com/Shougo/dein.vim/master/bin/installer.sh > installer.sh
-sh ./installer.sh ~/.config/nvim/bundles
+brew install python
+sudo easy_install pip
+pip install --user git+git://github.com/powerline/powerline
 ```
+
+
+### Fix item2
 
 ```
 # A xterm-256color based TERMINFO that adds the escape sequences for italic.
@@ -43,4 +50,18 @@ sh ./installer.sh ~/.config/nvim/bundles
 xterm-256color|xterm with 256 colors and italic,
 	sitm=\E[3m, ritm=\E[23m,
 	use=xterm-256color,
+```
+
+## Useful commands
+
+Check DNS:
+
+```
+scutil --dns | grep 'nameserver\[[0-9]*\]'
+```
+
+Set DNS
+
+```
+networksetup -setdnsservers Wi-Fi 1.1.1.1
 ```
