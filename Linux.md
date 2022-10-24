@@ -159,7 +159,7 @@ GTK_USE_PORTAL=1 MOZ_USE_XINPUT2=1 MOZ_ENABLE_WAYLAND=1 /usr/lib/firefox/firefox
 ## Telegram
 
 ```
-QT_QPA_PLATFORMTHEME='xdgdesktopportal' telegram-desktop
+QT_QPA_PLATFORMTHEME=xdgdesktopportal telegram-desktop
 ```
 
 ## Mailspring
