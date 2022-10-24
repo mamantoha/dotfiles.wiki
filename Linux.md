@@ -155,3 +155,9 @@ GTK_USE_PORTAL=1 /usr/bin/code --enable-features=UseOzonePlatform --ozone-platfo
 ```
 GTK_USE_PORTAL=1 MOZ_USE_XINPUT2=1 MOZ_ENABLE_WAYLAND=1 /usr/lib/firefox/firefox
 ```
+
+## Mailspring
+
+```
+GTK_USE_PORTAL=1 mailspring --disable-gpu --enable-features=UseOzonePlatform --ozone-platform=wayland
+```
