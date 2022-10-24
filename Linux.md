@@ -1,3 +1,22 @@
+## Wayland
+
+### Wayland environment
+
+`~/.config/environment.d/envvars.conf`
+
+```
+GTK_USE_PORTAL=1
+QT_QPA_PLATFORMTHEME=xdgdesktopportal
+MOZ_USE_XINPUT2=1
+MOZ_ENABLE_WAYLAND=1
+```
+
+### Electron
+
+```
+electron --enable-features=UseOzonePlatform --ozone-platform=wayland
+```
+
 ## Noto Color Emoji fontconfig
 
 Usage:
@@ -142,23 +161,4 @@ qdbus org.kde.KWin /KWin reconfigure
 ```
 hwdec=vaapi
 save-position-on-quit=yes
-```
-
-## Wayland
-
-### Wayland environment
-
-`~/.config/environment.d/envvars.conf`
-
-```
-GTK_USE_PORTAL=1
-QT_QPA_PLATFORMTHEME=xdgdesktopportal
-MOZ_USE_XINPUT2=1
-MOZ_ENABLE_WAYLAND=1
-```
-
-### Electron
-
-```
-electron --enable-features=UseOzonePlatform --ozone-platform=wayland
 ```
