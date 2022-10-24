@@ -144,26 +144,21 @@ hwdec=vaapi
 save-position-on-quit=yes
 ```
 
-## VS Code
+## Wayland
+
+### Wayland environment
+
+`~/.config/environment.d/envvars.conf`
 
 ```
-GTK_USE_PORTAL=1 /usr/bin/code --enable-features=UseOzonePlatform --ozone-platform=wayland
+GTK_USE_PORTAL=1
+QT_QPA_PLATFORMTHEME=xdgdesktopportal
+MOZ_USE_XINPUT2=1
+MOZ_ENABLE_WAYLAND=1
 ```
 
-## Firefox
+### Electron
 
 ```
-GTK_USE_PORTAL=1 MOZ_USE_XINPUT2=1 MOZ_ENABLE_WAYLAND=1 /usr/lib/firefox/firefox
-```
-
-## Telegram
-
-```
-QT_QPA_PLATFORMTHEME=xdgdesktopportal telegram-desktop
-```
-
-## Mailspring
-
-```
-GTK_USE_PORTAL=1 mailspring --disable-gpu --enable-features=UseOzonePlatform --ozone-platform=wayland
+electron --enable-features=UseOzonePlatform --ozone-platform=wayland
 ```
