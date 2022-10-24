@@ -144,7 +144,7 @@ hwdec=vaapi
 save-position-on-quit=yes
 ```
 
-## vscode
+## VS Code
 
 ```
 GTK_USE_PORTAL=1 /usr/bin/code --enable-features=UseOzonePlatform --ozone-platform=wayland
