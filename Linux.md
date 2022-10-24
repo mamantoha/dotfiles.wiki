@@ -143,3 +143,15 @@ qdbus org.kde.KWin /KWin reconfigure
 hwdec=vaapi
 save-position-on-quit=yes
 ```
+
+## vscode
+
+```
+GTK_USE_PORTAL=1 /usr/bin/code --enable-features=UseOzonePlatform --ozone-platform=wayland
+```
+
+## Firefox
+
+```
+GTK_USE_PORTAL=1 MOZ_USE_XINPUT2=1 MOZ_ENABLE_WAYLAND=1 /usr/lib/firefox/firefox
+```
