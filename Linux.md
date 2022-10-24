@@ -17,9 +17,19 @@ GDK_SCALE=2
 
 ### Electron
 
+Add to your application exec command line:
+
 ```
-electron --enable-features=UseOzonePlatform --ozone-platform=wayland
+--enable-features=UseOzonePlatform --ozone-platform=wayland
 ```
+
+or
+
+```
+--ozone-platform-hint=auto
+```
+
+for Electron 20.
 
 ## Noto Color Emoji fontconfig
 
