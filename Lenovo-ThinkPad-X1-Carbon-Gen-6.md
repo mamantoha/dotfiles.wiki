@@ -13,6 +13,32 @@ GRUB_CMDLINE_LINUX_DEFAULT="quiet splash psmouse.synaptics_intertouch=1 mitigati
 sudo update-grub
 ```
 
+## HDR display color calibration
+
+```
+wget https://www.notebookcheck.net/uploads/tx_nbc2/B140QAN02_0.icm
+sudo cp B140QAN02_0.icm /usr/share/color/icc/colord
+```
+
+Find your display's object path:
+
+```
+colormgr get-devices | sed -rn 's/Object Path:\s*(.*eDP_1.*)/\1/p'
+```
+
+And your new color profile object path:
+
+```
+colormgr get-profiles | grep -4 -i B140QAN02
+```
+
+And finally activate the profile and set it as the default for this display:
+
+```
+colormgr device-add-profile <device object id> <profile object id>
+colormgr device-make-profile-default <device object id> <profile object id>
+```
+
 ## Intel Graphics UHD 620
 
 ```console
