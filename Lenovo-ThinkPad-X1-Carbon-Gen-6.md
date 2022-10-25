@@ -15,50 +15,31 @@ sudo update-grub
 
 ## HDR display color calibration
 
-```
+```console
 wget https://www.notebookcheck.net/uploads/tx_nbc2/B140QAN02_0.icm
 sudo cp B140QAN02_0.icm /usr/share/color/icc/colord
 ```
 
 Find your display's object path:
 
-```
+```console
 colormgr get-devices | sed -rn 's/Object Path:\s*(.*eDP_1.*)/\1/p'
 ```
 
 And your new color profile object path:
 
-```
+```console
 colormgr get-profiles | grep -4 -i B140QAN02
 ```
 
 And finally activate the profile and set it as the default for this display:
 
-```
+```console
 colormgr device-add-profile <device object id> <profile object id>
 colormgr device-make-profile-default <device object id> <profile object id>
 ```
 
-## Intel Graphics UHD 620
-
-```console
-sudo apt purge xserver-xorg-video-intel
-```
-
-The `modesetting` driver causes tearing in some situations. You can install the `xserver-xorg-video-intel` driver instead and enable the "TearFree" option in your configuration file:
-
-`/usr/share/X11/xorg.conf.d/20-intel.conf`
-
-```
-Section "Device"
-  Identifier "Intel Graphics"
-  Driver     "intel"
-  Option     "TearFree" "true"
-  Option     "DRI" "3"
-EndSection
-```
-
-## Ubuntu wakes up after a few seconds of sleep
+## Wake up after a few seconds of sleep
 
 `/etc/systemd/system/suspendfix.service`
 
