@@ -176,3 +176,22 @@ qdbus org.kde.KWin /KWin reconfigure
 hwdec=vaapi
 save-position-on-quit=yes
 ```
+
+## Chrome/Chromium
+
+`~/.config/chromium-flags.conf`
+
+```config
+--ozone-platform-hint=auto
+
+--ignore-gpu-blocklist
+--enable-gpu-rasterization
+--enable-zero-copy
+
+--disable-gpu-driver-bug-workarounds
+
+--enable-accelerated-video-decode
+--enable-features=VaapiVideoDecoder,VaapiVideoEncoder
+
+--force-dark-mode
+```
