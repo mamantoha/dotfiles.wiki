@@ -51,6 +51,8 @@ systemctl --user status homebrew.mysql.service
 ln -s /run/mysqld/mysqld.sock /tmp/mysql.sock
 ```
 
+Edit `/home/linuxbrew/.linuxbrew/opt/mysql/homebrew.mysql.service`
+
 ### Fix autostart
 
 Edit `/usr/lib/tmpfiles.d/mysqld.conf`
