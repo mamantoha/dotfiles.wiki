@@ -53,6 +53,20 @@ ln -s /run/mysqld/mysqld.sock /tmp/mysql.sock
 
 Edit `/home/linuxbrew/.linuxbrew/opt/mysql/homebrew.mysql.service`
 
+```
+[Unit]
+Description=Homebrew generated unit for mysql
+
+[Install]
+WantedBy=default.target
+
+[Service]
+Type=simple
+ExecStart=/home/linuxbrew/.linuxbrew/opt/mysql/bin/mysqld_safe --datadir=/home/linuxbrew/.linuxbrew/var/mysql
+Restart=always
+WorkingDirectory=/home/linuxbrew/.linuxbrew/var/mysql
+```
+
 ### Fix autostart
 
 Edit `/usr/lib/tmpfiles.d/mysqld.conf`
