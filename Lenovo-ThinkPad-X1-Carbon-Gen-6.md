@@ -3,11 +3,12 @@
 `/etc/default/grub`
 
 ```
-GRUB_CMDLINE_LINUX_DEFAULT="quiet splash psmouse.synaptics_intertouch=1 mitigations=off"
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash psmouse.synaptics_intertouch=1 mitigations=off intel_idle.max_cstate=1"
 ```
 
 * `psmouse.synaptics_intertouch=1` - to get the TrackPoint and Touchpad to work at the same time.
 * `mitigations=off` - disable all optional CPU mitigations in order to improve system performance but potentially putting the hardware at risk
+* `intel_idle.max_cstate=1` - disables deep sleep states to make the system feel more responsive and avoid latency issues, at the cost of power efficiency.
 
 ```console
 sudo update-grub
